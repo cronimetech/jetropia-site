@@ -22,18 +22,18 @@
 <link rel="alternate" hreflang="ja" href="https://cronimetech.github.io/jetropia-site/privacy/ja/">
 <link rel="alternate" hreflang="ko" href="https://cronimetech.github.io/jetropia-site/privacy/ko/">
 <link rel="alternate" hreflang="x-default" href="https://cronimetech.github.io/jetropia-site/privacy/">
-<link rel="icon" href="../img/icon.png">
-<link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="icon" href="../img/icon.png?v=977">
+<link rel="apple-touch-icon" href="../img/icon.png?v=977">
 <link rel="stylesheet" href="../site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar"><div class="wrap">
-<a class="brand" href="../"><img src="../img/icon.png" alt="" width="44" height="44">Jetropia</a>
+<a class="brand" href="../"><img src="../img/icon.png?v=977" alt="" width="44" height="44">Jetropia</a>
 <nav aria-label="Jetropia"><a href="../privacy/" aria-current="page">Privacy</a><a href="../support/">Support</a></nav>
 </div></header>
 <main id="main" class="wrap narrow">
-<div class="head"><h1>Jetropia: Privacy Policy</h1><p>Cronime Ltd · Effective date: 26 December 2026</p><nav aria-label="Language"><ul class="langs"><li><a href="../privacy/" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="../privacy/tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="../privacy/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../privacy/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../privacy/es/" lang="es" hreflang="es">Español</a></li><li><a href="../privacy/pt/" lang="pt" hreflang="pt">Português</a></li><li><a href="../privacy/ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="../privacy/ko/" lang="ko" hreflang="ko">한국어</a></li></ul></nav></div>
+<div class="head"><h1>Jetropia: Privacy Policy</h1><p>Cronime Ltd · Effective date: <time datetime="2026-12-27">2026-12-27</time></p><nav aria-label="Language"><ul class="langs"><li><a href="../privacy/" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="../privacy/tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="../privacy/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../privacy/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../privacy/es/" lang="es" hreflang="es">Español</a></li><li><a href="../privacy/pt/" lang="pt" hreflang="pt">Português</a></li><li><a href="../privacy/ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="../privacy/ko/" lang="ko" hreflang="ko">한국어</a></li></ul></nav></div>
 <article class="doc">
 <p>This policy explains what information the iPhone game <strong>Jetropia</strong> uses, why, who receives it and what your rights are.</p>
 <h2>Who we are</h2>
@@ -43,13 +43,17 @@
 <li>There is no account. The game never asks for your name, email, phone number, photos, contacts or precise location.</li>
 <li>Your progress is saved only on your iPhone. We have no game server and no cloud save.</li>
 <li>The game is free and offers rewarded videos by Google AdMob. For these videos, Google receives some data from your device. There is no other ad network.</li>
-<li>There are no personalised ads and no tracking across other companies' apps and websites.</li>
-<li>We receive nothing about you from the game unless you write to us. This version has no in-app purchases and no analytics service of ours.</li>
+<li>We ask Google for non-personalised ads. Jetropia does not request permission to track you across other companies’ apps and websites.</li>
+<li>Purchases and rewarded videos are optional. Apple handles payments. The game uses Unity IAP to process purchases.</li>
 <li>We do not sell your personal information.</li>
 </ul>
 <h2>What stays on your iPhone</h2>
 <p>The game saves your progress, your settings and the airline name you choose. It also stores a random Player ID and a small list of planned reminders. All of this stays inside the app and we cannot see it. The Player ID reaches us only if you put it in a message to support.</p>
 <p>Deleting the game deletes this data. If you back up your iPhone, the backup may contain a copy. It is covered by Apple's terms and your own backup settings.</p>
+<h2>Purchases and restoring items</h2>
+<p>Apple processes App Store payments. Jetropia does not ask for your card number. The game saves transaction IDs on your iPhone to avoid granting an item twice. Restoring a purchase checks your entitlements with Apple.</p>
+<p>Unity IAP can send Unity information about purchase attempts, failures, completed payments and delivery. This can include the item, price, transaction IDs and a receipt or signed transaction. Unity uses this information to run the purchase service, prevent duplicates and analyse sales.</p>
+<p>Unity IAP’s iOS privacy manifest lists purchase history, user and device IDs, product interactions, other usage data and diagnostics as linked to you. Data can include session IDs and app and system versions. Unity may infer your country from your IP address.</p>
 <h2>Rewarded videos and the data Google receives</h2>
 <p>You watch a video only if you tap a button that offers one. The game is complete without them. To have a video ready, the game contacts Google while you play, even if you never watch one. Google's ad software and consent tool may process this data:</p>
 <div class="tbl" role="region" aria-label="Rewarded videos and the data Google receives" tabindex="0"><table><thead><tr><th scope="col">Data</th><th scope="col">What it is</th><th scope="col">Linked to you or your device?</th></tr></thead><tbody>
@@ -67,7 +71,7 @@
 <ul>
 <li><strong>Videos:</strong> you always decide whether to watch one.</li>
 <li><strong>Privacy Settings:</strong> before it requests an ad, the game asks Google's consent tool whether a privacy choice must be offered to you. If so, Google's form appears, and you can open it again in the game under <strong>Settings &gt; Privacy Settings</strong>.</li>
-<li><strong>Tracking:</strong> the game does not show Apple's tracking question, because it does not track you.</li>
+<li><strong>Tracking:</strong> The game does not request Apple’s advertising identifier (IDFA).</li>
 </ul>
 <h2>Notifications</h2>
 <p>If you allow notifications, the game plans reminders on your iPhone itself. No server is involved. You can turn them off in the game under <strong>Settings &gt; Notifications</strong> or in iPhone Settings.</p>
@@ -75,6 +79,7 @@
 <p>The game sends us no message by itself. If you email us, we receive your email address, what you write and any details you include, such as game version, Player ID, iPhone model, iOS version and language. We use them only to answer you and to fix the problem.</p>
 <h2>Who receives data, and our legal basis</h2>
 <ul>
+<li>When you make a purchase, we use the transaction details needed to verify the order and deliver the item you bought. Apple processes payment and Unity IAP helps us fulfil the order.</li>
 <li><strong>Google</strong> (Google LLC / Google Ireland Ltd) receives the ad data listed above. Legal basis: our legitimate interest in keeping the game free with ads that are not personalised.</li>
 <li><strong>Support emails</strong> come to us. Legal basis: our legitimate interest in answering your request.</li>
 </ul>
@@ -82,19 +87,20 @@
 <h2>How long data is kept</h2>
 <ul>
 <li>Data on your iPhone: until you delete the game.</li>
+<li>Deleting the game does not delete transaction records held by <a href="https://www.apple.com/legal/privacy/data/en/app-store/">Apple</a> or <a href="https://docs.unity.com/en-us/iap/privacy-and-consent/overview">Unity</a>.</li>
 <li>Ad data at Google: as set out in Google's own policy.</li>
 <li>Support emails: up to 2 years after your request is closed.</li>
 </ul>
 <h2>Children</h2>
-<p>Jetropia is made for a general audience. It is not directed at children under 13. The videos are requested without personalisation for every player, whatever their age, and we ask Google to show only ads up to its PG content rating. If a child has written to us, a parent can ask us to delete the message.</p>
+<p>Jetropia is made for a general audience. It is not directed at children under 13. The videos are requested without personalisation for every player, whatever their age, and we ask Google to show only ads up to its G content rating. If a child has written to us, a parent can ask us to delete the message.</p>
 <h2>Your rights</h2>
 <p>Depending on where you live, you can ask for access to your personal data, for correction, deletion or a copy, and you can object to its use or ask us to restrict it. This includes rights under the GDPR and UK GDPR, KVKK Article 11 in Türkiye, the LGPD in Brazil and US state laws. You can also complain to your data protection authority.</p>
-<p>Write to <a href="mailto:serkan@cronime.com">serkan@cronime.com</a> with the subject "Privacy request". We answer within 30 days. We have no accounts and hold no game data about you, so support emails are normally the only data we can find. For data held by Google, you can also use <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
+<p>Write to <a href="mailto:serkan@cronime.com">serkan@cronime.com</a> with the subject "Privacy request". We answer within 30 days. For data held by Google, you can also use <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
 <h2>Apple, links and this website</h2>
 <p>Apple runs the App Store and handles ratings and reviews under its own privacy policy: <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a><br>It gives developers download statistics. If you share analytics with app developers in iPhone Settings, Apple may also give us crash reports and usage figures that do not identify you.</p>
 <p>The game opens web pages only when you tap a link or an ad. This website uses no cookies, scripts or analytics. It is hosted on GitHub Pages. GitHub may process your IP address to deliver and protect the page: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">docs.github.com/site-policy/privacy-policies/github-general-privacy-statement</a></p>
 <h2>Changes</h2>
-<p>If a later version of the game uses data in another way, for example by adding purchases or personalised ads, we will update this page before that version is released and change the date above.</p>
+<p>If a future version changes how the game uses your data, we will update this page and its effective date before releasing it.</p>
 <h2>Contact</h2>
 <p>Cronime Ltd, a company registered in the United Kingdom. Email: <a href="mailto:serkan@cronime.com">serkan@cronime.com</a></p>
 </article>
