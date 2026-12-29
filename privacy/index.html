@@ -43,12 +43,13 @@
 <li>There is no account. The game never asks for your name, email, phone number, photos, contacts or precise location.</li>
 <li>Your progress is saved only on your iPhone. We have no game server and no cloud save.</li>
 <li>The game is free and offers rewarded videos by Google AdMob. For these videos, Google receives some data from your device. There is no other ad network.</li>
+<li><strong>Google Firebase</strong> receives play statistics and crash reports only if you allow it: the game asks you first, in every country. We never use them for ads.</li>
 <li>We ask Google for non-personalised ads. Jetropia does not request permission to track you across other companies’ apps and websites.</li>
 <li>Purchases and rewarded videos are optional. Apple handles payments. The game uses Unity IAP to process purchases.</li>
 <li>We do not sell your personal information.</li>
 </ul>
 <h2>What stays on your iPhone</h2>
-<p>The game saves your progress, your settings and the airline name you choose. It also stores a random Player ID and a small list of planned reminders. All of this stays inside the app and we cannot see it. The Player ID reaches us only if you put it in a message to support.</p>
+<p>The game saves your progress, your settings and the airline name you choose. It also stores a random Player ID and a small list of planned reminders. All of this stays inside the app and we cannot see it, with one exception: where the game sends play statistics, they carry your Player ID (see below). Otherwise the Player ID reaches us only if you put it in a message to support.</p>
 <p>Deleting the game deletes this data. If you back up your iPhone, the backup may contain a copy. It is covered by Apple's terms and your own backup settings.</p>
 <p><strong>Technical notes.</strong> The game keeps a short list of recent errors on your iPhone, for example a failed purchase or save. It leaves your iPhone only if you send it to support. You see it in the message and can delete it.</p>
 <h2>Purchases and restoring items</h2>
@@ -68,10 +69,21 @@
 </tbody></table></div>
 <p>Google uses this to choose, show and measure ads, to limit how often you see the same ad, to prevent fraud, to offer privacy choices and to improve its service. We ask Google not to personalise the ads for any player.</p>
 <p>Google explains how it handles this data here: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a><br>In AdMob we see totals, such as the number of videos watched. They do not show us who you are.</p>
+<h2>Play statistics and crash reports</h2>
+<p>We use Google Firebase to see where players get stuck and why the game fails. The game asks you first, in every country, and sends nothing unless you tap Share or turn it on in Settings. Firebase then receives:</p>
+<ul>
+<li><strong>Play statistics:</strong> for example steps reached, buttons used, time played, totals of in-game money, videos watched, offers seen, and purchases with item, price and transaction ID.</li>
+<li><strong>Device and app:</strong> iPhone model, iOS and game version, language, and an approximate location estimated from your IP address.</li>
+<li><strong>Identifiers:</strong> random IDs that Firebase creates for this installation, and your Player ID.</li>
+<li><strong>Crash and error reports:</strong> the place in the game's code that failed, the state of the device at that moment and a random installation ID. They do not carry your Player ID.</li>
+</ul>
+<p>We do not use this data for ads. The game does not give Firebase your name, your email or Apple's advertising ID. Google explains how Firebase handles data here: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
 <h2>Your choices</h2>
 <ul>
 <li><strong>Videos:</strong> you always decide whether to watch one.</li>
 <li><strong>Privacy Settings:</strong> before it requests an ad, the game asks Google's consent tool whether a privacy choice must be offered to you. If so, Google's form appears, and you can open it again in the game under <strong>Settings &gt; Privacy Settings</strong>.</li>
+<li><strong>Play statistics and crash reports:</strong> each has its own switch in the game under <strong>Settings &gt; Privacy and data</strong>. Turn either off or on at any time. You can also reset your data there.</li>
+<li><strong>Play statistics:</strong> write to us with your Player ID and we will delete the statistics stored under it. Deleting the game stops the sending.</li>
 <li><strong>Tracking:</strong> The game does not request Apple’s advertising identifier (IDFA).</li>
 </ul>
 <h2>Notifications</h2>
@@ -82,6 +94,7 @@
 <ul>
 <li>When you make a purchase, we use the transaction details needed to verify the order and deliver the item you bought. Apple processes payment and Unity IAP helps us fulfil the order.</li>
 <li><strong>Google</strong> (Google LLC / Google Ireland Ltd) receives the ad data listed above. Legal basis: our legitimate interest in keeping the game free with ads that are not personalised.</li>
+<li><strong>Google Firebase</strong> (Google LLC / Google Ireland Ltd) receives the play statistics and crash reports described above and processes them for us. Legal basis: your permission.</li>
 <li><strong>Support emails</strong> come to us. Legal basis: our legitimate interest in answering your request.</li>
 </ul>
 <p>We may also disclose data if the law requires it. Google processes data in the United States, the European Union and other countries. Where the law requires safeguards for this, such as the European Commission's Standard Contractual Clauses, the transfer relies on them.</p>
@@ -90,6 +103,7 @@
 <li>Data on your iPhone: until you delete the game.</li>
 <li>Deleting the game does not delete transaction records held by <a href="https://www.apple.com/legal/privacy/data/en/app-store/">Apple</a> or <a href="https://docs.unity.com/en-us/iap/privacy-and-consent/overview">Unity</a>.</li>
 <li>Ad data at Google: as set out in Google's own policy.</li>
+<li>Play statistics at Google: records tied to an ID for at most 14 months. Totals without an ID can be kept longer. Crash reports: 90 days.</li>
 <li>Support emails: up to 2 years after your request is closed.</li>
 </ul>
 <h2>Children</h2>

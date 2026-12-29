@@ -43,12 +43,13 @@
 <li>Hesap yoktur. Oyun adınızı, e-postanızı, telefon numaranızı, fotoğraflarınızı, kişilerinizi veya kesin konumunuzu hiçbir zaman istemez.</li>
 <li>İlerlemeniz yalnızca iPhone'unuzda saklanır. Oyun sunucumuz ve bulut kaydımız yoktur.</li>
 <li>Oyun ücretsizdir ve Google AdMob'un ödüllü videolarını sunar. Bu videolar için Google cihazınızdan bazı veriler alır. Başka reklam ağı yoktur.</li>
+<li><strong>Google Firebase</strong> oyun istatistiklerini ve çökme raporlarını yalnızca izin verirseniz alır: oyun her ülkede önce size sorar. Bunları reklam için hiçbir zaman kullanmayız.</li>
 <li>Google’dan kişiselleştirilmemiş reklamlar isteriz. Jetropia, sizi başka şirketlerin uygulamalarında ve sitelerinde izlemek için izin istemez.</li>
 <li>Satın alımlar ve ödüllü videolar isteğe bağlıdır. Ödemeleri Apple işler. Oyun, satın alma işlemlerini Unity IAP üzerinden yürütür.</li>
 <li>Kişisel bilgilerinizi satmayız.</li>
 </ul>
 <h2>iPhone'unuzda kalanlar</h2>
-<p>Oyun ilerlemenizi, ayarlarınızı ve seçtiğiniz havayolu adını kaydeder. Ayrıca rastgele bir Oyuncu Kimliği (Player ID) ve planlanan hatırlatmaların küçük bir listesini saklar. Bunların hepsi uygulamanın içinde kalır, biz göremeyiz. Oyuncu Kimliği bize yalnızca siz destek mesajınıza eklerseniz ulaşır.</p>
+<p>Oyun ilerlemenizi, ayarlarınızı ve seçtiğiniz havayolu adını kaydeder. Ayrıca rastgele bir Oyuncu Kimliği (Player ID) ve planlanan hatırlatmaların küçük bir listesini saklar. Bunların hepsi uygulamanın içinde kalır, biz göremeyiz. Tek istisna: oyunun istatistik gönderdiği yerlerde istatistikler Oyuncu Kimliğinizi taşır (aşağıya bakın). Bunun dışında Oyuncu Kimliği bize yalnızca siz destek mesajınıza eklerseniz ulaşır.</p>
 <p>Oyunu sildiğinizde bu veriler de silinir. iPhone'unuzu yedekliyorsanız yedekte bir kopya bulunabilir. Yedek, Apple'ın koşullarına ve sizin yedekleme ayarlarınıza tabidir.</p>
 <p><strong>Teknik notlar.</strong> Oyun, başarısız bir satın alma veya kayıt gibi son hataların kısa bir listesini iPhone’unuzda tutar. Bu liste yalnızca siz destek ekibine gönderirseniz iPhone’unuzdan çıkar. Listeyi mesajda görür ve silebilirsiniz.</p>
 <h2>Satın alımlar ve geri yükleme</h2>
@@ -68,10 +69,21 @@
 </tbody></table></div>
 <p>Google bunları reklam seçmek, göstermek ve ölçmek, aynı reklamın tekrarını sınırlamak, sahteciliği önlemek, gizlilik seçenekleri sunmak ve hizmetini geliştirmek için kullanır. Google'dan reklamları hiçbir oyuncu için kişiselleştirmemesini isteriz.</p>
 <p>Google bu verileri nasıl işlediğini burada açıklar: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a><br>Biz AdMob'da yalnızca toplamları görürüz, örneğin izlenen video sayısını. Bunlar bize kim olduğunuzu göstermez.</p>
+<h2>Oyun istatistikleri ve çökme raporları</h2>
+<p>Oyuncuların nerede takıldığını ve oyunun neden hata verdiğini görmek için Google Firebase kullanırız. Oyun her ülkede önce size sorar; Paylaş'a dokunmadıkça veya Ayarlar'dan açmadıkça hiçbir şey göndermez. Bu durumda Firebase şunları alır:</p>
+<ul>
+<li><strong>Oyun istatistikleri:</strong> örneğin ulaşılan adımlar, kullanılan düğmeler, oynama süresi, oyun içi para toplamları, izlenen videolar, görülen teklifler ve ürün, fiyat, işlem kimliği bilgisiyle satın alımlar.</li>
+<li><strong>Cihaz ve uygulama:</strong> iPhone modeli, iOS ve oyun sürümü, dil ve IP adresinizden tahmin edilen yaklaşık konum.</li>
+<li><strong>Kimlikler:</strong> Firebase'in bu kurulum için oluşturduğu rastgele kimlikler ve Oyuncu Kimliğiniz.</li>
+<li><strong>Çökme ve hata raporları:</strong> oyunun kodunda hatanın oluştuğu yer, cihazın o andaki durumu ve rastgele bir kurulum kimliği. Oyuncu Kimliğinizi taşımazlar.</li>
+</ul>
+<p>Bu verileri reklam için kullanmayız. Oyun, Firebase'e adınızı, e-postanızı veya Apple'ın reklam kimliğini vermez. Google, Firebase'in verileri nasıl işlediğini burada açıklar: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
 <h2>Tercihleriniz</h2>
 <ul>
 <li><strong>Videolar:</strong> izleyip izlememeye her zaman siz karar verirsiniz.</li>
 <li><strong>Gizlilik Ayarları:</strong> oyun, reklam istemeden önce Google'ın onay aracına size bir gizlilik seçeneği sunulması gerekip gerekmediğini sorar. Gerekiyorsa Google'ın formu açılır; formu daha sonra oyunda <strong>Ayarlar &gt; Gizlilik Ayarları</strong> bölümünden yeniden açabilirsiniz.</li>
+<li><strong>Oyun istatistikleri ve çökme raporları:</strong> oyunda <strong>Ayarlar &gt; Gizlilik ve veriler</strong> bölümünde her birinin ayrı anahtarı vardır. İkisini de istediğiniz zaman kapatıp açabilirsiniz. Verilerinizi de orada sıfırlayabilirsiniz.</li>
+<li><strong>Oyun istatistikleri:</strong> Oyuncu Kimliğinizle bize yazın, o kimlik altında tutulan istatistikleri silelim. Oyunu silmek gönderimi durdurur.</li>
 <li><strong>İzleme:</strong> Oyun Apple’ın reklam kimliğini (IDFA) talep etmez.</li>
 </ul>
 <h2>Bildirimler</h2>
@@ -82,6 +94,7 @@
 <ul>
 <li>Siparişinizi doğrulamak ve satın aldığınız ürünü oyun içinde teslim etmek için gerekli işlem bilgilerini kullanırız. Ödemeyi Apple işler. Ürünün tesliminde Unity IAP kullanırız.</li>
 <li><strong>Google</strong> (Google LLC / Google Ireland Ltd) yukarıda listelenen reklam verilerini alır. Hukuki sebep: oyunu kişiselleştirilmemiş reklamlarla ücretsiz tutmaya yönelik meşru menfaatimiz.</li>
+<li><strong>Google Firebase</strong> (Google LLC / Google Ireland Ltd) yukarıda anlatılan oyun istatistiklerini ve çökme raporlarını alır ve bizim adımıza işler. Hukuki sebep: açık rızanız.</li>
 <li><strong>Destek e-postaları</strong> bize gelir. Hukuki sebep: talebinizi yanıtlamaya yönelik meşru menfaatimiz.</li>
 </ul>
 <p>Kanunen zorunlu olduğunda da veri açıklayabiliriz. Google verileri ABD'de, Avrupa Birliği'nde ve başka ülkelerde işler. Kanunun bunun için güvence aradığı yerlerde aktarım, Avrupa Komisyonu'nun Standart Sözleşme Maddeleri veya KVKK madde 9'daki mekanizmalar gibi güvencelere dayanır.</p>
@@ -90,6 +103,7 @@
 <li>iPhone'unuzdaki veriler: oyunu silene kadar.</li>
 <li>Oyunu silmek <a href="https://www.apple.com/legal/privacy/data/en/app-store/">Apple</a> veya <a href="https://docs.unity.com/en-us/iap/privacy-and-consent/overview">Unity</a> tarafından tutulan işlem kayıtlarını silmez.</li>
 <li>Google'daki reklam verileri: Google'ın kendi politikasındaki süre boyunca.</li>
+<li>Google'daki oyun istatistikleri: bir kimliğe bağlı kayıtlar en fazla 14 ay. Kimlik içermeyen toplamlar daha uzun tutulabilir. Çökme raporları: 90 gün.</li>
 <li>Destek e-postaları: talebiniz kapandıktan sonra en fazla 2 yıl.</li>
 </ul>
 <h2>Çocuklar</h2>

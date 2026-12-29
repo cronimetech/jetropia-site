@@ -43,12 +43,13 @@
 <li>Es gibt kein Konto. Das Spiel fragt nie nach Name, E-Mail-Adresse, Telefonnummer, Fotos, Kontakten oder genauem Standort.</li>
 <li>Dein Fortschritt wird nur auf deinem iPhone gespeichert. Wir haben keinen Spielserver und keinen Cloud-Speicher.</li>
 <li>Das Spiel ist kostenlos und bietet Belohnungsvideos von Google AdMob an. Für diese Videos erhält Google einige Daten von deinem Gerät. Ein anderes Werbenetzwerk gibt es nicht.</li>
+<li><strong>Google Firebase</strong> erhält Spielstatistiken und Absturzberichte nur, wenn du es erlaubst: Das Spiel fragt dich in jedem Land zuerst. Wir verwenden sie nie für Werbung.</li>
 <li>Wir fordern bei Google nicht personalisierte Werbung an. Jetropia bittet nicht um Erlaubnis, deine Aktivitäten in Apps und auf Websites anderer Unternehmen zu verfolgen.</li>
 <li>Käufe und Werbevideos mit Belohnungen sind freiwillig. Apple wickelt Zahlungen ab. Das Spiel verwendet Unity IAP für Käufe.</li>
 <li>Wir verkaufen deine personenbezogenen Daten nicht.</li>
 </ul>
 <h2>Was auf deinem iPhone bleibt</h2>
-<p>Das Spiel speichert deinen Fortschritt, deine Einstellungen und den Namen, den du für deine Airline auswählst. Außerdem speichert es eine zufällige Spieler-ID (Player ID) und eine kleine Liste geplanter Erinnerungen. Das alles bleibt in der App, und wir können es nicht sehen. Die Spieler-ID erhalten wir nur, wenn du sie in eine Nachricht an uns einfügst.</p>
+<p>Das Spiel speichert deinen Fortschritt, deine Einstellungen und den Namen, den du für deine Airline auswählst. Außerdem speichert es eine zufällige Spieler-ID (Player ID) und eine kleine Liste geplanter Erinnerungen. Das alles bleibt in der App, und wir können es nicht sehen. Eine Ausnahme: Wo das Spiel Spielstatistiken sendet, enthalten sie deine Spieler-ID (siehe unten). Sonst erhalten wir die Spieler-ID nur, wenn du sie in eine Nachricht an uns einfügst.</p>
 <p>Wenn du das Spiel löschst, werden diese Daten gelöscht. Ein Backup deines iPhones kann eine Kopie enthalten. Dafür gelten die Bedingungen von Apple und deine eigenen Backup-Einstellungen.</p>
 <p><strong>Technische Hinweise.</strong> Das Spiel speichert auf deinem iPhone eine kurze Liste der letzten Fehler, zum Beispiel einen fehlgeschlagenen Kauf oder Speichervorgang. Sie verlässt dein iPhone nur, wenn du sie an den Support sendest. Du siehst sie in der Nachricht und kannst sie löschen.</p>
 <h2>Käufe und Wiederherstellung</h2>
@@ -68,10 +69,21 @@
 </tbody></table></div>
 <p>Google verwendet sie, um Werbung auszuwählen, zu zeigen und zu messen, Wiederholungen derselben Werbung zu begrenzen, Betrug zu verhindern, Datenschutzoptionen anzubieten und seinen Dienst zu verbessern. Wir bitten Google, die Werbung für keinen Spieler zu personalisieren.</p>
 <p>Wie Google mit diesen Daten umgeht, steht hier: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a><br>In AdMob sehen wir nur Summen, etwa die Zahl der angesehenen Videos. Sie zeigen uns nicht, wer du bist.</p>
+<h2>Spielstatistiken und Absturzberichte</h2>
+<p>Wir verwenden Google Firebase, um zu sehen, wo Spieler nicht weiterkommen und warum das Spiel Fehler hat. Das Spiel fragt dich in jedem Land zuerst und sendet nichts, solange du nicht auf „Teilen“ tippst oder es in den Einstellungen einschaltest. Firebase erhält dann:</p>
+<ul>
+<li><strong>Spielstatistiken:</strong> zum Beispiel erreichte Schritte, benutzte Schaltflächen, Spielzeit, Summen des Spielgelds, angesehene Videos, gesehene Angebote sowie Käufe mit Artikel, Preis und Transaktions-ID.</li>
+<li><strong>Gerät und App:</strong> iPhone-Modell, iOS- und Spielversion, Sprache und ein ungefährer Standort, der aus deiner IP-Adresse geschätzt wird.</li>
+<li><strong>Kennungen:</strong> zufällige IDs, die Firebase für diese Installation erstellt, und deine Spieler-ID.</li>
+<li><strong>Absturz- und Fehlerberichte:</strong> die Stelle im Code des Spiels, an der der Fehler auftrat, der Zustand des Geräts in diesem Moment und eine zufällige Installations-ID. Deine Spieler-ID enthalten sie nicht.</li>
+</ul>
+<p>Wir verwenden diese Daten nicht für Werbung. Das Spiel gibt Firebase weder deinen Namen noch deine E-Mail-Adresse noch Apples Werbe-ID. Google erklärt hier, wie Firebase mit Daten umgeht: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
 <h2>Deine Wahlmöglichkeiten</h2>
 <ul>
 <li><strong>Videos:</strong> Du entscheidest immer selbst, ob du eines ansiehst.</li>
 <li><strong>Datenschutz-Einstellungen:</strong> Bevor das Spiel Werbung anfordert, fragt es Googles Einwilligungstool, ob dir eine Datenschutzauswahl angeboten werden muss. Falls ja, erscheint das Formular von Google. Du kannst es im Spiel unter <strong>Einstellungen &gt; Datenschutz-Einstellungen</strong> erneut öffnen.</li>
+<li><strong>Spielstatistiken und Absturzberichte:</strong> Beide haben im Spiel unter <strong>Einstellungen &gt; Datenschutz und Daten</strong> einen eigenen Schalter. Du kannst jeden jederzeit aus- oder einschalten. Dort kannst du auch deine Daten zurücksetzen.</li>
+<li><strong>Spielstatistiken:</strong> Schreib uns mit deiner Spieler-ID, dann löschen wir die darunter gespeicherten Statistiken. Wenn du das Spiel löschst, wird nichts mehr gesendet.</li>
 <li><strong>Tracking:</strong> Das Spiel fordert die Werbekennung von Apple (IDFA) nicht an.</li>
 </ul>
 <h2>Mitteilungen</h2>
@@ -82,6 +94,7 @@
 <ul>
 <li>Wenn du etwas kaufst, verwenden wir die Transaktionsdaten, die zum Prüfen der Bestellung und zur Lieferung des Artikels nötig sind. Apple wickelt die Zahlung ab. Unity IAP unterstützt uns bei der Lieferung.</li>
 <li><strong>Google</strong> (Google LLC / Google Ireland Ltd) erhält die oben genannten Werbedaten. Rechtsgrundlage: unser berechtigtes Interesse, das Spiel mit nicht personalisierter Werbung kostenlos zu halten.</li>
+<li><strong>Google Firebase</strong> (Google LLC / Google Ireland Ltd) erhält die oben beschriebenen Spielstatistiken und Absturzberichte und verarbeitet sie für uns. Rechtsgrundlage: deine Einwilligung.</li>
 <li><strong>Support-E-Mails</strong> gehen an uns. Rechtsgrundlage: unser berechtigtes Interesse, deine Anfrage zu beantworten.</li>
 </ul>
 <p>Wir können Daten auch weitergeben, wenn das Gesetz es verlangt. Google verarbeitet Daten in den USA, der Europäischen Union und anderen Ländern. Wo das Gesetz dafür Garantien verlangt, etwa die Standardvertragsklauseln der Europäischen Kommission, stützt sich die Übermittlung darauf.</p>
@@ -90,6 +103,7 @@
 <li>Daten auf deinem iPhone: bis du das Spiel löschst.</li>
 <li>Wenn du das Spiel löschst, bleiben die bei <a href="https://www.apple.com/legal/privacy/data/en/app-store/">Apple</a> oder <a href="https://docs.unity.com/en-us/iap/privacy-and-consent/overview">Unity</a> gespeicherten Transaktionsdaten davon unberührt.</li>
 <li>Werbedaten bei Google: so lange, wie es Googles eigene Richtlinie festlegt.</li>
+<li>Spielstatistiken bei Google: Datensätze mit einer ID höchstens 14 Monate. Summen ohne ID können länger aufbewahrt werden. Absturzberichte: 90 Tage.</li>
 <li>Support-E-Mails: bis zu 2 Jahre nach Abschluss deiner Anfrage.</li>
 </ul>
 <h2>Kinder</h2>
